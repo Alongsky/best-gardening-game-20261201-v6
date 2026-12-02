@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny Patch — a gardening game</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="title">🌻 Sunny Patch</div>
+    <div class="pill" id="hud-day">Day 1 / 28</div>
+    <div class="pill" id="hud-season">Spring</div>
+    <div class="pill" id="hud-weather">☀️ Sunny</div>
+    <div class="pill coins" id="hud-coins">🪙 40</div>
+    <div class="pill" id="hud-level">Lv 1</div>
+    <div class="xp-wrap"><div class="xp-bar"><div id="hud-xp"></div></div><span id="hud-xp-text">0 XP</span></div>
+    <div class="pill" id="hud-streak">🔥 0d streak</div>
+    <button class="pill hand" id="hud-hand" title="Click to hold the watering can">In hand: 🪣 Tin Can</button>
+    <button id="next-day">Next day ⏭</button>
+  </header>
+  <div id="main">
+    <div id="garden-col">
+      <canvas id="garden" width="836" height="600"></canvas>
+      <div id="log"></div>
+    </div>
+    <aside id="side">
+      <section>
+        <h2>📅 Season calendar — 28 days</h2>
+        <div id="calendar"></div>
+        <div id="forecast"></div>
+      </section>
+      <section>
+        <h2>🌱 Seed pouch — click a packet to plant it</h2>
+        <div id="seeds"></div>
+      </section>
+      <section>
+        <h2>🧺 Harvest basket <span class="hint">(★ Gold ×2 · ★★ Perfect ×3)</span></h2>
+        <div id="basket"></div>
+      </section>
+      <section>
+        <h2>🏪 Market stall — prices change daily</h2>
+        <div id="market"></div>
+      </section>
+      <section>
+        <h2>🛒 Garden shop</h2>
+        <div id="shop"></div>
+      </section>
+      <section>
+        <h2>🤝 Neighbour quest &amp; daily goal</h2>
+        <div id="quests"></div>
+      </section>
+    </aside>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
