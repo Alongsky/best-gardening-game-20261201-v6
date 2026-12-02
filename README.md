@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200/badge)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Sunny Patch v6](https://img.shields.io/badge/Sunny_Patch-v6-7ec850)](https://github.com/Alongsky/best-gardening-game-20261201-v6)
-[![Node 22](https://img.shields.io/badge/node-22-green)](https://github.com/Alongsky/best-gardening-game-20261201-v6)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Alongsky/best-gardening-game-20261201-v6/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Alongsky/best-gardening-game-20261201-v6/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 # Sunny Patch v6 — a gardening game
 
